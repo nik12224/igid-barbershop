@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İgid Barbershop · Növbə və köməkçi</title>
+<meta name="description" content="İgid Barbershop, Qusar. Kişi saç kəsimi, saqqal, toy düzümü. Qiymətlər və onlayn növbə: xidməti seç, vaxtı seç, WhatsApp-a göndər.">
+<meta property="og:title" content="İgid Barbershop · Qusar">
+<meta property="og:description" content="Qiymətlər və onlayn növbə. 08:00–22:00, Çingiz Qurbanov küçəsi.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1B1A17">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B1A17'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' fill='%23F4EFE6' text-anchor='middle'%3EI%3C/text%3E%3Crect x='44' y='12' width='6' height='40' rx='3' fill='%23B23A2E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HairSalon","name":"İgid Barbershop","telephone":"+994777422285",
+"address":{"@type":"PostalAddress","streetAddress":"Çingiz Qurbanov küçəsi","addressLocality":"Qusar","addressCountry":"AZ"},
+"openingHours":"Mo-Su 08:00-22:00","priceRange":"3–150 ₼","sameAs":["https://www.tiktok.com/@igid_38"]}
+</script>
+<style>
+/* ============ ТОКЕНЫ ============
+   Шрифты: Oswald (заголовки, «барбер-вывеска») + Onest (текст). Обе с latin-ext (ə ğ ı ş ç ö ü) и кириллицей.
+   Палитра: бумага + чернила + бутылочно-зелёный акцент + барбер-красный только для декора. */
+:root{
+  --bg:#F4EFE6; --bg2:#EBE4D8; --card:#FFFDF9;
+  --ink:#1B1A17; --mut:#5E584F; --line:#D9D0C1;
+  --acc:#1E5A47; --acc2:#164536; --acc-soft:#E2ECE7;
+  --red:#B23A2E; --brass:#A57C3C;
+  --wa:#1F9D55; --wa2:#18834A;
+  --r:18px; --r2:12px;
+  --sh:0 1px 2px rgba(27,26,23,.06),0 8px 24px rgba(27,26,23,.07);
+  --sh2:0 2px 4px rgba(27,26,23,.08),0 18px 40px rgba(27,26,23,.14);
+  --ease:cubic-bezier(.22,.8,.24,1);
+  --fh:'Oswald','Arial Narrow',Arial,sans-serif;
+  --fb:'Onest',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--fb);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--fh);font-weight:600;line-height:1.08;letter-spacing:.2px;text-transform:uppercase}
+section{padding:72px 0}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--acc)}
+.kicker::before{content:"";width:26px;height:2px;background:var(--brass)}
+h2{font-size:clamp(34px,6vw,52px);margin:10px 0 8px}
+.lead{color:var(--mut);max-width:560px}
+
+/* ============ ШАПКА ============ */
+header{position:sticky;top:0;z-index:40;background:rgba(244,239,230,.88);backdrop-filter:saturate(1.2) blur(10px);-webkit-backdrop-filter:saturate(1.2) blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.sc{border-bottom-color:var(--line)}
+.hbar{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--fh);font-size:24px;font-weight:700;letter-spacing:1px}
+.logo small{display:block;font-family:var(--fb);font-size:11px;font-weight:500;letter-spacing:1.5px;color:var(--mut);margin-top:-2px}
+.pole{width:10px;height:36px;border-radius:6px;background:repeating-linear-gradient(-45deg,var(--red) 0 6px,#fff 6px 12px,var(--acc) 12px 18px,#fff 18px 24px);background-size:100% 34px;animation:pole 2.4s linear infinite;box-shadow:inset 0 0 0 1.5px var(--ink)}
+@keyframes pole{to{background-position:0 34px}}
+.hr{display:flex;align-items:center;gap:8px}
+.hbook{height:40px;display:none;align-items:center;padding:0 16px;border-radius:999px;background:var(--acc);color:#fff;font-weight:600;font-size:15px;transition:background .2s,transform .2s}
+.hbook:hover{background:var(--acc2);transform:translateY(-1px)}
+header.sc .hbook{display:inline-flex}
+.lang{display:flex;background:var(--bg2);border-radius:999px;padding:3px}
+.lang button{padding:7px 14px;border-radius:999px;font-size:14px;font-weight:600;color:var(--mut);transition:all .25s var(--ease)}
+.lang button.on{background:var(--ink);color:var(--bg)}
+.lang button:not(.on):hover{color:var(--ink)}
+
+/* ============ КНОПКИ ============ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:14px;font-weight:600;font-size:17px;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .25s}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-main{background:var(--acc);color:#fff;box-shadow:0 6px 18px rgba(30,90,71,.28)}
+.btn-main:hover{background:var(--acc2);transform:translateY(-2px);box-shadow:0 12px 26px rgba(30,90,71,.34)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:var(--wa2);transform:translateY(-2px);box-shadow:0 10px 22px rgba(31,157,85,.3)}
+.btn-line{background:var(--card);border:1.5px solid var(--line)}
+.btn-line:hover{border-color:var(--ink);transform:translateY(-2px);box-shadow:var(--sh)}
+.btn:active{transform:translateY(0) scale(.98)}
+
+/* ============ ПЕРВЫЙ ЭКРАН ============ */
+.hero{padding:34px 0 56px}
+.hero-grid{display:grid;gap:28px}
+.hero h1{font-size:clamp(46px,10.5vw,84px);font-weight:700;line-height:1.05}
+.hero h1 span{color:var(--acc)}
+.hero p{font-size:19px;color:var(--mut);margin:14px 0 24px;max-width:480px}
+.hero .acts{display:grid;gap:12px}
+.busy{display:flex;gap:10px;align-items:flex-start;margin-top:18px;padding:12px 14px;border-radius:12px;background:var(--bg2);font-size:15px;color:var(--ink);max-width:520px}
+.bz{flex:none;width:22px;height:22px;border-radius:50%;background:var(--acc);margin-top:1px;position:relative}
+.bz::after{content:"";position:absolute;left:10px;top:4px;width:2px;height:7px;background:#fff;border-radius:2px;transform-origin:50% 100%;animation:tick 2s steps(8) infinite}
+@keyframes tick{to{transform:rotate(360deg)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:8px 13px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:14px;font-weight:500}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--wa);box-shadow:0 0 0 3px rgba(31,157,85,.18)}
+.chip i.off{background:var(--red);box-shadow:0 0 0 3px rgba(178,58,46,.15)}
+.hero-art{position:relative;border-radius:24px;background:var(--ink);color:var(--bg);padding:28px;overflow:hidden;min-height:220px;display:flex;flex-direction:column;justify-content:flex-end}
+.hero-art::before{content:"";position:absolute;right:-40px;top:-40px;width:220px;height:220px;border-radius:50%;border:2px solid rgba(165,124,60,.45)}
+.hero-art::after{content:"";position:absolute;right:30px;top:24px;width:16px;height:120px;border-radius:9px;background:repeating-linear-gradient(-45deg,var(--red) 0 8px,#fff 8px 16px,#2E7A62 16px 24px,#fff 24px 32px);background-size:100% 45px;animation:pole2 2.4s linear infinite}
+@keyframes pole2{to{background-position:0 45px}}
+.hero-art b{font-family:var(--fh);font-size:15px;letter-spacing:2px;color:#D9C29A;font-weight:500}
+.hero-art .big{font-family:var(--fh);font-size:46px;line-height:1;margin:6px 0 4px;text-transform:uppercase}
+.hero-art .sub{color:#CFC6B8;font-size:15px}
+@media(min-width:860px){
+  .hero{padding:64px 0 88px}
+  .hero-grid{grid-template-columns:1.25fr .9fr;align-items:center;gap:48px}
+  .hero .acts{grid-template-columns:auto auto;justify-content:start}
+  .hero-art{min-height:380px;padding:38px}
+  .hero-art .big{font-size:64px}
+  section{padding:104px 0}
+}
+
+/* ============ ЦЕНЫ (просто меню, без кликов) ============ */
+#prices{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.menu{display:grid;gap:14px;margin-top:30px}
+.grp{background:var(--bg);border-radius:var(--r);padding:8px 18px 10px;transition:box-shadow .3s,transform .3s var(--ease)}
+.grp:hover{box-shadow:var(--sh);transform:translateY(-2px)}
+.gh{display:flex;align-items:center;gap:10px;padding:12px 0 6px;font-family:var(--fh);font-size:21px;text-transform:uppercase;letter-spacing:.5px}
+.gi{width:36px;height:36px;border-radius:10px;background:var(--acc);color:#fff;display:grid;place-items:center;flex:none}
+.gi svg{width:20px;height:20px}
+.mr{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:11px 0;border-top:1px dashed var(--line)}
+.mr:first-of-type{border-top:0}
+.mr span{line-height:1.3}.mr span small{display:block;color:var(--mut);font-size:14px;margin-top:2px}
+.mr b{font-family:var(--fh);font-weight:600;font-size:20px;color:var(--acc);white-space:nowrap}
+.pcta{margin-top:22px;display:flex}
+.pnote{margin-top:14px;font-size:14px;color:var(--mut)}
+.shop{margin-top:34px;display:grid;gap:12px}
+.shop h3{font-size:22px}
+.goods{display:flex;flex-wrap:wrap;gap:8px}
+.good{padding:9px 14px;border-radius:999px;background:var(--bg);font-size:15px;border:1px solid var(--line);transition:border-color .2s,transform .2s}
+.good:hover{border-color:var(--ink);transform:translateY(-1px)}
+.good b{font-weight:600;margin-left:6px;color:var(--acc)}
+@media(min-width:860px){.menu{grid-template-columns:1fr 1fr;align-items:start}}
+
+/* ============ ЗАПИСЬ: мастер по шагам ============ */
+.book{margin-top:30px;background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:var(--sh);overflow:hidden}
+.prog{padding:18px 20px 0}
+.prog .pt{display:flex;justify-content:space-between;font-size:14px;color:var(--mut);font-weight:500}
+.prog .pt b{color:var(--ink)}
+.bar{height:6px;border-radius:6px;background:var(--bg2);margin-top:10px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc);border-radius:6px;transition:width .5s var(--ease)}
+.pane{padding:18px 20px 8px;display:none}
+.pane.on{display:block;animation:pIn .45s var(--ease)}
+.pane.back{animation:pBack .45s var(--ease)}
+@keyframes pIn{from{opacity:0;transform:translateX(24px)}}
+@keyframes pBack{from{opacity:0;transform:translateX(-24px)}}
+.q{font-family:var(--fh);font-size:28px;text-transform:uppercase;line-height:1.1}
+.qs{color:var(--mut);font-size:15px;margin:4px 0 14px}
+.gl{font-size:13px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;color:var(--mut);margin:16px 0 8px}
+.rows{display:grid;gap:8px}
+.row{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);transition:border-color .2s,background .2s,transform .2s var(--ease),box-shadow .2s;min-height:64px}
+.row:hover{border-color:var(--ink);transform:translateY(-1px);box-shadow:var(--sh)}
+.row .ri{width:40px;height:40px;border-radius:12px;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;color:var(--acc);flex:none;transition:all .2s}
+.row .ri svg{width:22px;height:22px}
+.row .rt2{flex:1;line-height:1.25}
+.row .rt2 b{display:block;font-weight:600;font-size:16.5px}
+.row .rt2 small{color:var(--mut);font-size:14px}
+.row .rp{font-family:var(--fh);font-size:18px;font-weight:600;white-space:nowrap}
+.row .ck{width:26px;height:26px;border-radius:50%;border:2px solid var(--line);flex:none;display:grid;place-items:center;transition:all .25s var(--ease);color:transparent}
+.row.on{border-color:var(--acc);background:var(--acc-soft)}
+.row.on .ri{background:var(--acc);border-color:var(--acc);color:#fff}
+.row.on .ck{background:var(--acc);border-color:var(--acc);color:#fff;transform:scale(1.08)}
+.row.on .rp{color:var(--acc2)}
+.mo{margin-top:14px;border-radius:14px;border:1.5px dashed var(--line)}
+.mob{width:100%;display:flex;justify-content:space-between;align-items:center;min-height:56px;padding:0 14px;font-weight:600;transition:color .2s}
+.mob:hover{color:var(--acc)}
+.mo .pl{width:30px;height:30px;border-radius:50%;background:var(--bg2);display:grid;place-items:center;transition:transform .45s var(--ease),background .3s,color .3s}
+.mo.open .pl{transform:rotate(45deg);background:var(--acc);color:#fff}
+.acc-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+.acc-body>div{overflow:hidden}
+.mo.open .acc-body{grid-template-rows:1fr}
+.acc-in{padding:0 12px 12px;opacity:0;transform:translateY(-6px);transition:opacity .35s .1s,transform .45s var(--ease)}
+.mo.open .acc-in{opacity:1;transform:none}
+.acc-in .gl:first-child{margin-top:4px}
+.days{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.day{min-height:64px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);font-weight:600;line-height:1.2;transition:all .2s var(--ease)}
+.day small{display:block;font-weight:400;font-size:13px;color:var(--mut);margin-top:3px}
+.day:hover{border-color:var(--ink);transform:translateY(-1px)}
+.day.on{background:var(--acc);border-color:var(--acc);color:#fff}.day.on small{color:#D6E7DF}
+.tg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+@media(min-width:600px){.tg{grid-template-columns:repeat(6,1fr)}}
+.tm{min-height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);font-weight:600;font-size:16px;font-variant-numeric:tabular-nums;transition:all .2s var(--ease)}
+.tm:hover{border-color:var(--ink);transform:translateY(-1px)}
+.tm.on{background:var(--acc);border-color:var(--acc);color:#fff;box-shadow:0 6px 16px rgba(30,90,71,.25)}
+.none{color:var(--mut);font-size:15px;padding:6px 0}
+.hint{font-size:14px;color:var(--mut);margin-top:12px}
+.sumc{border-radius:14px;background:var(--bg);padding:6px 16px;margin-bottom:16px}
+.sl{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-top:1px dashed var(--line);font-size:15.5px}
+.sl:first-child{border-top:0}
+.sl span{color:var(--mut)}.sl b{text-align:right;font-weight:600}
+.sl button{color:var(--acc);font-weight:600;font-size:14px;padding:4px 0 4px 10px;transition:color .2s}
+.sl button:hover{color:var(--acc2);text-decoration:underline}
+.fields{display:grid;gap:14px}
+label.f{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+.inp{width:100%;min-height:54px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);padding:0 16px;font:inherit;font-size:17px;color:var(--ink);transition:border-color .2s,box-shadow .2s;outline:none}
+.inp:focus{border-color:var(--acc);box-shadow:0 0 0 4px rgba(30,90,71,.12)}
+.inp.bad{border-color:var(--red);box-shadow:0 0 0 4px rgba(178,58,46,.1)}
+.phone{display:flex;gap:8px}
+.cc{flex:none;min-height:54px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);padding:0 12px;font-weight:600;display:flex;align-items:center;gap:6px;transition:border-color .2s}
+.cc:hover{border-color:var(--ink)}
+.err{color:var(--red);font-size:14px;margin-top:6px;display:none}.err.show{display:block}
+.small{font-size:13px;color:var(--mut);margin-top:12px}
+.nav{position:sticky;bottom:0;display:flex;gap:10px;padding:14px 20px 18px;background:linear-gradient(to top,var(--card) 80%,rgba(255,253,249,0));}
+.nav .btn{min-height:56px}
+.nav .bk{flex:none;width:56px;padding:0;background:var(--bg);border:1.5px solid var(--line)}
+.nav .bk:hover{border-color:var(--ink)}
+.nav .nx{flex:1}
+.nav .off{opacity:.45;cursor:not-allowed;box-shadow:none!important;transform:none!important}
+.done-p{text-align:center;padding:30px 20px 10px}
+.done-p .ok{width:70px;height:70px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;margin:0 auto 14px;animation:pop .5s var(--ease)}
+@media(min-width:860px){.prog{padding:26px 34px 0}.pane{padding:22px 34px 8px}.nav{padding:16px 34px 26px}.fields{grid-template-columns:1fr 1.2fr}}
+
+/* ============ АДРЕС ============ */
+.info{display:grid;gap:14px;margin-top:30px}
+.ic{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;transition:transform .25s var(--ease),box-shadow .25s}
+.ic:hover{transform:translateY(-3px);box-shadow:var(--sh2)}
+.ic h3{font-size:20px;margin-bottom:6px}
+.ic p{color:var(--mut)}
+.ic .btn{margin-top:14px;min-height:48px;font-size:16px;width:100%}
+@media(min-width:860px){.info{grid-template-columns:repeat(3,1fr)}}
+
+/* ============ ПОДВАЛ / ПЛАВАЮЩАЯ ============ */
+footer{background:var(--ink);color:#CFC6B8;padding:40px 0 110px;font-size:15px}
+footer .logo{color:var(--bg)}
+footer .logo small{color:#9C9385}
+.fl{display:flex;flex-wrap:wrap;gap:18px;margin-top:18px}
+.fl a{border-bottom:1px solid transparent;transition:border-color .2s,color .2s}
+.fl a:hover{color:#fff;border-color:#fff}
+.made{margin-top:22px;font-size:13px;color:#8E8577}
+.made a{color:#D9C29A}
+.fab{position:fixed;right:16px;bottom:16px;z-index:50;display:flex;align-items:center;gap:10px;background:var(--acc);color:#fff;border-radius:999px;padding:0 20px 0 16px;height:58px;font-weight:600;box-shadow:0 10px 28px rgba(30,90,71,.42);transition:transform .3s var(--ease),box-shadow .3s,opacity .3s}
+.fab:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 16px 34px rgba(30,90,71,.5)}
+.fab svg{width:26px;height:26px}
+.fab.hide{opacity:0;pointer-events:none;transform:translateY(20px)}
+
+
+/* ============ ПОМОЩНИК ============ */
+.bot{position:fixed;z-index:60;right:16px;bottom:16px;width:min(390px,calc(100vw - 32px));height:min(600px,calc(100dvh - 32px));background:var(--card);border-radius:22px;box-shadow:0 24px 60px rgba(27,26,23,.28);display:flex;flex-direction:column;overflow:hidden;transform-origin:100% 100%;transform:scale(.6) translateY(30px);opacity:0;pointer-events:none;transition:transform .45s var(--ease),opacity .3s}
+.bot.open{transform:none;opacity:1;pointer-events:auto}
+@media(max-width:600px){.bot{right:0;bottom:0;width:100vw;height:88dvh;border-radius:22px 22px 0 0;transform-origin:50% 100%}}
+.bh{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--ink);color:var(--bg)}
+.bav{width:40px;height:40px;border-radius:50%;background:var(--acc);display:grid;place-items:center;font-family:var(--fh);font-size:20px;position:relative;flex:none}
+.bav::after{content:"";position:absolute;right:0;bottom:0;width:11px;height:11px;border-radius:50%;background:#4CD995;border:2px solid var(--ink)}
+.bh b{display:block;font-size:16px}.bh small{color:#B8AFA2;font-size:13px}
+.bx{margin-left:auto;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:var(--bg);font-size:22px;transition:background .2s,transform .3s var(--ease)}
+.bx:hover{background:rgba(255,255,255,.12);transform:rotate(90deg)}
+.bm{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;background:var(--bg);overscroll-behavior:contain}
+.msg{max-width:86%;padding:10px 14px;border-radius:16px;font-size:15.5px;line-height:1.45;animation:pop .35s var(--ease)}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}}
+.msg.b{background:var(--card);border:1px solid var(--line);border-bottom-left-radius:5px;align-self:flex-start}
+.msg.u{background:var(--acc);color:#fff;border-bottom-right-radius:5px;align-self:flex-end}
+.msg .pl2{display:flex;justify-content:space-between;gap:12px;padding:3px 0;border-bottom:1px dashed var(--line)}
+.msg .pl2:last-child{border:0}.msg .pl2 b{color:var(--acc);white-space:nowrap}
+.mact{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.mact a,.mact button{display:inline-flex;align-items:center;min-height:38px;padding:0 12px;border-radius:10px;background:var(--acc-soft);color:var(--acc2);font-weight:600;font-size:14px;transition:background .2s,color .2s,transform .2s}
+.mact a:hover,.mact button:hover{background:var(--acc);color:#fff;transform:translateY(-1px)}
+.typing{display:flex;gap:4px;padding:14px}.typing i{width:7px;height:7px;border-radius:50%;background:var(--mut);animation:dot 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes dot{50%{opacity:.25;transform:translateY(-3px)}}
+.bq{display:flex;gap:6px;overflow-x:auto;padding:10px 12px 4px;background:var(--card);scrollbar-width:none}
+.bq::-webkit-scrollbar{display:none}
+.bq button{flex:none;min-height:38px;padding:0 13px;border-radius:999px;border:1.5px solid var(--line);font-size:14px;font-weight:500;transition:border-color .2s,background .2s,transform .2s}
+.bq button:hover{border-color:var(--acc);background:var(--acc-soft);transform:translateY(-1px)}
+.bf{display:flex;gap:8px;padding:10px 12px calc(12px + env(safe-area-inset-bottom));background:var(--card)}
+.bf input{flex:1;min-height:46px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);padding:0 14px;font:inherit;font-size:16px;outline:none;transition:border-color .2s}
+.bf input:focus{border-color:var(--acc)}
+.bf button{width:46px;height:46px;border-radius:12px;background:var(--acc);color:#fff;display:grid;place-items:center;transition:background .2s,transform .2s}
+.bf button:hover{background:var(--acc2);transform:translateY(-1px)}
+.fab.hide{opacity:0;pointer-events:none;transform:translateY(20px)}
+.demo{font-size:12px;color:var(--mut);text-align:center;padding:0 0 4px;background:var(--card)}
+/* появление при прокрутке */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap hbar">
+    <a href="#top" class="logo" aria-label="İgid Barbershop"><span class="pole"></span><span>İGİD<small>BARBERSHOP · QUSAR</small></span></a>
+    <div class="hr"><a href="#book" class="hbook" data-t="fab_b">Yazıl</a><div class="lang" role="group" aria-label="Dil / Язык">
+      <button data-l="az" class="on">AZ</button><button data-l="ru">RU</button>
+    </div></div>
+  </div>
+</header>
+
+<main id="top">
+<!-- ============ ПЕРВЫЙ ЭКРАН ============ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 data-t="h1">Qusarda <span>kişi</span> bərbəri</h1>
+      <p data-t="hsub">Saç, saqqal, toy düzümü. Növbəni 1 dəqiqəyə tut, zəng etməyə ehtiyac yoxdur.</p>
+      <div class="acts">
+        <a href="#book" class="btn btn-main"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18"/></svg><span data-t="b_book">Növbəyə yazıl</span></a>
+        <button class="btn btn-line" type="button" data-bot><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12Z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01" stroke-width="3" stroke-linecap="round"/></svg><span data-t="b_ask">Köməkçidən soruş</span></button>
+      </div>
+      <div class="busy"><span class="bz"></span><span data-t="busy">Usta işləyərkən telefona cavab vermir. Növbə yalnız saytdan.</span></div>
+      <div class="chips">
+        <span class="chip"><i id="dot"></i><span id="openTxt">08:00–22:00</span></span>
+        <span class="chip">📍 <span data-t="chip_addr">Çingiz Qurbanov küç.</span></span>
+        <a class="chip" href="https://www.tiktok.com/@igid_38" target="_blank" rel="noopener">TikTok · 17.9K</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <b>QUSAR</b>
+      <div class="big">10 ₼-dan</div>
+      <div class="sub" data-t="art_sub">Sadə saç kəsimi. Qiymətlər aşağıdadır.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ЦЕНЫ ============ -->
+<section id="prices">
+  <div class="wrap">
+    <span class="kicker rv" data-t="k_prices">Qiymətlər</span>
+    <h2 class="rv" data-t="h_prices">Nə qədərə?</h2>
+    <div class="menu" id="menu"></div>
+    <p class="pnote" data-t="pnote">Aralıq qiymət saçın uzunluğundan və işin həcmindən asılıdır. Dəqiq qiyməti usta deyəcək.</p>
+    <div class="pcta"><a href="#book" class="btn btn-main" data-t="b_book">Növbəyə yazıl</a></div>
+    <div class="shop rv">
+      <h3 data-t="h_shop">Satışda da var</h3>
+      <div class="goods" id="goods"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ЗАПИСЬ ============ -->
+<section id="book">
+  <div class="wrap">
+    <span class="kicker rv" data-t="k_book">Növbə</span>
+    <h2 class="rv" data-t="h_book">3 addımda yazıl</h2>
+    <div class="book rv" id="bk">
+      <div class="prog"><div class="pt"><b id="ptS"></b><span id="ptN"></span></div><div class="bar"><i id="pbar"></i></div></div>
+      <div class="pane" id="p1"><div class="q" data-t="q1">Nə edək?</div><div class="qs" data-t="qs1">Bir və ya bir neçə xidmət seç.</div><div id="svcList"></div></div>
+      <div class="pane" id="p2"><div class="q" data-t="q2">Nə vaxt gələrsən?</div><div class="qs" data-t="qs2">Gün və saatı seç. Usta təsdiq edəcək.</div><div class="days" id="days"></div><div id="times"></div><p class="hint" data-t="hint_time">Nahar fasiləsi 13:00–15:00.</p></div>
+      <div class="pane" id="p3"><div class="q" data-t="q3">Son addım</div><div class="qs" data-t="qs3">Yoxla və adını, nömrəni yaz.</div>
+        <div class="sumc" id="sumc"></div>
+        <div class="fields">
+          <div><label class="f" for="nm" data-t="f_name">Adın</label><input class="inp" id="nm" autocomplete="given-name" maxlength="30"><div class="err" id="eNm"></div></div>
+          <div><label class="f" for="ph" data-t="f_phone">Telefon</label><div class="phone"><button class="cc" id="cc" type="button" aria-label="Ölkə kodu">🇦🇿 +994</button><input class="inp" id="ph" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="77 742 22 85"></div><div class="err" id="ePh"></div></div>
+        </div>
+        <p class="small" data-t="small">Sorğu ustaya hazır mesaj kimi gedir, usta boş olanda təsdiq edəcək.</p>
+      </div>
+      <div class="nav"><button class="btn bk" id="bBack" type="button" aria-label="Geri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 6l-6 6 6 6"/></svg></button><a class="btn btn-main nx" id="bNext" href="#bk"></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ АДРЕС ============ -->
+<section id="where" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker rv" data-t="k_where">Ünvan</span>
+    <h2 class="rv" data-t="h_where">Harda yerləşir?</h2>
+    <div class="info">
+      <div class="ic rv">
+        <h3 data-t="i_addr_h">Ünvan</h3>
+        <p data-t="i_addr">Qusar, Çingiz Qurbanov küçəsi</p>
+        <a class="btn btn-line" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%C4%B0gid+Barbershop+Qusar+%C3%87ingiz+Qurbanov" data-t="i_map">Xəritədə aç</a>
+      </div>
+      <div class="ic rv">
+        <h3 data-t="i_time_h">İş saatları</h3>
+        <p data-t="i_time">Hər gün 08:00–22:00<br>Nahar: 13:00–15:00</p>
+        <a class="btn btn-main" href="#book" data-t="b_book">Növbəyə yazıl</a>
+      </div>
+      <div class="ic rv">
+        <h3 data-t="i_con_h">Sualın var?</h3>
+        <p data-t="i_con">Köməkçi dərhal cavab verir. Lazım olsa, sualını ustaya ötürəcək.</p>
+        <button class="btn btn-line" type="button" data-bot data-t="b_ask">Köməkçidən soruş</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="logo"><span class="pole"></span><span>İGİD<small>BARBERSHOP · QUSAR</small></span></div>
+    <div class="fl">
+      <a href="https://www.tiktok.com/@igid_38" target="_blank" rel="noopener">TikTok</a>
+    </div>
+    <div class="made"><span data-t="made">Sayt:</span> <a href="https://claude.ai/artifact/QUQkZQXyeB31mbwypb1sPU" target="_blank" rel="noopener">Tamam</a></div>
+  </div>
+</footer>
+
+<button class="fab" id="fab" type="button" data-bot aria-label="Köməkçi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12Z"/></svg><span data-t="fab">Köməkçi</span></button>
+
+<div class="bot" id="bot" role="dialog" aria-label="Köməkçi">
+  <div class="bh"><span class="bav">İ</span><div><b data-t="bt">İgid köməkçisi</b><small data-t="bs">Dərhal cavab verir</small></div><button class="bx" id="bx" type="button" aria-label="Bağla">×</button></div>
+  <div class="bm" id="bm"></div>
+  <div class="bq" id="bq"></div>
+  <form class="bf" id="bf"><input id="bi" maxlength="300" autocomplete="off"><button type="submit" aria-label="Göndər"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></form>
+  <div class="demo" data-t="bdemo">Saytın köməkçisi: qiymət, vaxt, ünvan, növbə.</div>
+</div>
+
+<script>
+/* ============ ДАННЫЕ (реальный прайс со встречи 04.12) ============ */
+const WA='994777422285';
+const SVC=[ // [id, az, ru, цена, главный?]
+ ['cut','Sadə saç kəsimi','Простая стрижка','10',1],
+ ['style','Model saç kəsimi','Стильная стрижка','15–30',1],
+ ['beard','Saqqal','Борода','5–20',1],
+ ['edge','Kantovka','Кантовка','3–5',1],
+ ['wax','Mum (lipuçka)','Воск (липучка)','5–15',1],
+ ['face','Üz təmizliyi (buxar)','Пар и чистка лица','20–35',1],
+ ['wed','Toy saç düzümü','Свадебная причёска','80–100',0],
+ ['hhen','Saça xına','Хна для волос','10–20',0],
+ ['bhen','Saqqala xına','Хна для бороды','10–20',0],
+ ['bker','Saqqal keratini','Кератин бороды','30–50',0],
+ ['hker','Saç keratini','Кератин волос','50–150',0],
+ ['perm','Perma (buruq saç)','Перма (кудри)','50–100',0]
+];
+const GOODS=[['Pivot Point şampun','Шампунь Pivot Point','15'],['Pivot Point maska','Маска Pivot Point','15'],['Redline gel','Гель Redline','15'],['Quru lak','Сухой лак','10'],['Ətirlər','Духи (на разлив)','?']];
+
+/* ============ ТЕКСТЫ AZ / RU ============ */
+const T={
+az:{h1:'Qusarda <span>kişi</span> bərbəri',hsub:'Saç, saqqal, toy düzümü. Növbəni burada 1 dəqiqəyə tut: xidmət, vaxt, ad.',b_ask:'Köməkçidən soruş',busy:'Usta işləyərkən telefona cavab vermir. Növbə yalnız saytdan, suallar köməkçiyə.',i_con:'Köməkçi dərhal cavab verir. Lazım olsa, sualını ustaya ötürəcək.',b_book:'Növbəyə yazıl',b_call:'Zəng et',chip_addr:'Çingiz Qurbanov küç.',art_sub:'Sadə saç kəsimi. Qiymətlər aşağıdadır.',k_prices:'Qiymətlər',h_prices:'Nə qədərə?',l_prices:'Xidmətə toxun, növbədə avtomatik seçiləcək.',more:'Bütün xidmətlər',pnote:'Aralıq qiymət saçın uzunluğundan və işin həcmindən asılıdır. Dəqiq qiyməti usta deyəcək.',h_shop:'Satışda da var',k_book:'Növbə',h_book:'3 addımda yazıl',l_book:'',s1:'Nə edək?',s2:'Nə vaxt?',hint_time:'Nahar fasiləsi 13:00–15:00.',s3:'Sən kimsən?',f_name:'Adın',f_phone:'Telefon',send:'Növbəni göndər ✓',small:'Sorğu ustaya hazır mesaj kimi gedir, usta boş olanda təsdiq edəcək. Adın və nömrən başqa yerdə saxlanmır.',k_where:'Ünvan',h_where:'Harda yerləşir?',i_addr_h:'Ünvan',i_addr:'Qusar, Çingiz Qurbanov küçəsi',i_map:'Xəritədə aç',i_time_h:'İş saatları',i_time:'Hər gün 08:00–22:00<br>Nahar: 13:00–15:00',i_con_h:'Sualın var?',made:'Sayt:',fab:'Köməkçi',fab_b:'Yazıl',q1:'Nə edək?',popular:'Ən çox seçilən',others:'Digər xidmətlər',qs1:'Bir və ya bir neçə xidmət seç.',q2:'Nə vaxt gələrsən?',qs2:'Gün və saatı seç. Usta təsdiq edəcək.',q3:'Son addım',qs3:'Yoxla və adını, nömrəni yaz.',st1:'Xidmət',st2:'Vaxt',st3:'Ad və telefon',next:'Davam et',pick1:'Xidmət seç',pick2:'Saat seç',morning:'Səhər',noon:'Gündüz',evening:'Axşam',noneT:'Bu gün boş saat qalmayıb, sabahı seç.',lS:'Xidmət',lT:'Vaxt',lP:'Təxmini qiymət',chg:'Dəyiş',bt:'İgid köməkçisi',bs:'Dərhal cavab verir',bdemo:'Saytın köməkçisi: qiymət, vaxt, ünvan, növbə.',
+ today:'Bu gün',tomorrow:'Sabah',after:'Birigün',open:'İndi açıqdır · 22:00-dək',lunch:'Nahar fasiləsi',closed:'Bağlıdır · 08:00-da açılır',
+ eName:'Adını yaz (yalnız hərflər).',ePh:'Nömrəni tam yaz: 9 rəqəm.',ePhOp:'Operator kodu səhvdir (50, 51, 55, 10, 60, 70, 77, 99).',ePhRu:'Nömrə 9 ilə başlamalıdır, 10 rəqəm.',
+ pickAll:'Xidməti və vaxtı seç',ready:'Hazırdır',namePh:'Məsələn: Elvin',ask:'soruş',
+ msgHello:'Salam! Saytdan yazıram. Növbə almaq istəyirəm.',msg:(s,d,t,n,p,r)=>`Salam! Saytdan növbə:\n• Xidmət: ${s}\n• Gün: ${d}\n• Saat: ${t}\n• Təxmini qiymət: ${r}\n• Ad: ${n}\n• Tel: ${p}\nTəsdiq edə bilərsiniz?`,
+ sum:(s,d,t)=>`<b>${s}</b> · ${d}, ${t}`,perf:'Salam! Ətirlər haqqında soruşmaq istəyirəm.'},
+ru:{h1:'<span>Мужской</span> барбер в Гусаре',hsub:'Стрижка, борода, свадебная причёска. Запись здесь за 1 минуту: услуга, время, имя.',b_ask:'Спросить помощника',busy:'Во время работы мастер не отвечает на телефон. Запись только через сайт, вопросы помощнику.',i_con:'Помощник отвечает сразу. Если нужно, передаст вопрос мастеру.',b_book:'Записаться',b_call:'Позвонить',chip_addr:'ул. Чингиз Гурбанова',art_sub:'Простая стрижка. Все цены ниже.',k_prices:'Цены',h_prices:'Сколько стоит?',l_prices:'Нажми на услугу, она сразу выберется в записи.',more:'Все услуги',pnote:'Цена «от–до» зависит от длины волос и объёма работы. Точную цену скажет мастер.',h_shop:'Ещё в продаже',k_book:'Запись',h_book:'Запись в 3 шага',l_book:'Выбери и отправь. Мастер подтвердит, когда освободится.',s1:'Что делаем?',s2:'Когда?',hint_time:'Обед 13:00–15:00.',s3:'Как тебя зовут?',f_name:'Имя',f_phone:'Телефон',send:'Отправить запись ✓',small:'Заявка уходит мастеру готовым сообщением, он подтвердит, когда освободится. Имя и номер больше нигде не хранятся.',k_where:'Адрес',h_where:'Где находимся?',i_addr_h:'Адрес',i_addr:'Гусар, ул. Чингиз Гурбанова',i_map:'Открыть карту',i_time_h:'Часы работы',i_time:'Каждый день 08:00–22:00<br>Обед: 13:00–15:00',i_con_h:'Есть вопрос?',made:'Сайт:',fab:'Помощник',fab_b:'Запись',q1:'Что делаем?',popular:'Чаще всего выбирают',others:'Другие услуги',qs1:'Выбери одну или несколько услуг.',q2:'Когда придёшь?',qs2:'Выбери день и время. Мастер подтвердит.',q3:'Последний шаг',qs3:'Проверь и напиши имя и номер.',st1:'Услуга',st2:'Время',st3:'Имя и телефон',next:'Дальше',pick1:'Выбери услугу',pick2:'Выбери время',morning:'Утро',noon:'День',evening:'Вечер',noneT:'Сегодня свободного времени нет, выбери завтра.',lS:'Услуга',lT:'Время',lP:'Примерная цена',chg:'Изменить',bt:'Помощник İgid',bs:'Отвечает сразу',bdemo:'Помощник сайта: цены, время, адрес, запись.',
+ today:'Сегодня',tomorrow:'Завтра',after:'Послезавтра',open:'Сейчас открыто · до 22:00',lunch:'Обед',closed:'Закрыто · откроемся в 08:00',
+ eName:'Напиши имя (только буквы).',ePh:'Введи номер полностью: 9 цифр.',ePhOp:'Неверный код оператора (50, 51, 55, 10, 60, 70, 77, 99).',ePhRu:'Номер должен начинаться с 9, 10 цифр.',
+ pickAll:'Выбери услугу и время',ready:'Готово',namePh:'Например: Эльвин',ask:'спроси',
+ msgHello:'Салам! Пишу с сайта. Хочу записаться.',msg:(s,d,t,n,p,r)=>`Салам! Запись с сайта:\n• Услуга: ${s}\n• День: ${d}\n• Время: ${t}\n• Примерная цена: ${r}\n• Имя: ${n}\n• Тел: ${p}\nПодтвердите, пожалуйста?`,
+ sum:(s,d,t)=>`<b>${s}</b> · ${d}, ${t}`,perf:'Салам! Хочу спросить про духи.'}
+};
+let L=(()=>{try{return localStorage.getItem('igid_lang')||((navigator.language||'').startsWith('ru')?'ru':'az')}catch(e){return 'az'}})();
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+
+/* ============ ИКОНКИ, ГРУППЫ, ПОЯСНЕНИЯ ============ */
+const ICO={
+ sc:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg>',
+ bd:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 6v5a7 7 0 0 0 14 0V6"/><path d="M9 14c1 1 2 1.3 3 1.3s2-.3 3-1.3"/><path d="M12 19v2"/></svg>',
+ fc:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9 10h.01M15 10h.01M9 15c1.7 1.3 4.3 1.3 6 0"/></svg>',
+ dr:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/></svg>',
+ sp:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8Z"/><path d="M19 17l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7Z"/></svg>',
+ rg:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="15" r="6"/><path d="M9 4h6l-1.5 3h-3Z"/></svg>',
+ ck:'<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'};
+const SI={cut:'sc',style:'sc',edge:'sc',perm:'sc',hker:'sp',hhen:'dr',beard:'bd',bhen:'dr',bker:'sp',wax:'fc',face:'fc',wed:'rg'};
+const DESC={cut:['Adi, səliqəli kəsim','Обычная аккуратная стрижка'],style:['Fade, model, istədiyin forma','Фейд, модельная, любая форма'],edge:['Saçın kənarlarını düzəltmək','Подравнять края, контур'],
+ perm:['Düz saçı buruq etmək','Сделать прямые волосы кудрявыми'],hker:['Saçı yumşaq və parlaq edir','Волосы мягкие и блестящие'],hhen:['Saçı təbii xına ilə boyamaq','Окрашивание волос хной'],
+ beard:['Saqqalı kəsmək və formaya salmaq','Подстричь и оформить бороду'],bhen:['Saqqalı xına ilə boyamaq','Окрашивание бороды хной'],bker:['Saqqal yumşaq və səliqəli olur','Борода мягкая и аккуратная'],
+ wax:['Üz, burun, qulaq tükləri mumla','Воск: лицо, нос, уши'],face:['Buxar və üz təmizliyi','Распаривание и чистка лица'],wed:['Bəy üçün saç düzümü','Причёска для жениха']};
+const GR=[['hair','Saç','Волосы','sc',['cut','style','edge','hhen','hker','perm']],['beard','Saqqal','Борода','bd',['beard','bhen','bker']],['face','Üz','Лицо','fc',['wax','face']],['wed','Toy','Свадьба','rg',['wed']]];
+const S=id=>SVC.find(x=>x[0]===id), nmS=x=>L==='az'?x[1]:x[2], dsS=id=>DESC[id][L==='az'?0:1];
+const st={svcs:[],day:0,time:null,cc:'994',step:1};
+
+/* ============ МЕНЮ ЦЕН ============ */
+function renderPrices(){
+  $('#menu').innerHTML=GR.map(g=>`<div class="grp"><div class="gh"><span class="gi">${ICO[g[3]]}</span>${L==='az'?g[1]:g[2]}</div>${
+    g[4].map(id=>{const x=S(id);return `<div class="mr"><span>${nmS(x)}<small>${dsS(id)}</small></span><b>${x[3]} ₼</b></div>`}).join('')}</div>`).join('');
+  $('#goods').innerHTML=GOODS.map((g,i)=>i===4
+    ?`<button class="good" type="button" data-bot="perf">${L==='az'?g[0]:g[1]}<b>${T[L].ask} →</b></button>`
+    :`<span class="good">${L==='az'?g[0]:g[1]}<b>${g[2]} ₼</b></span>`).join('');
+  setWa();
+}
+
+/* ============ ШАГ 1: услуги (можно несколько) ============ */
+const POP=['cut','style','beard','edge'];let moreOpen=false;
+function rowH(id){const x=S(id),on=st.svcs.includes(id);
+  return `<button type="button" class="row${on?' on':''}" data-s="${id}" aria-pressed="${on}"><span class="ri">${ICO[SI[id]]}</span><span class="rt2"><b>${nmS(x)}</b><small>${dsS(id)}</small></span><span class="rp">${x[3]} ₼</span><span class="ck">${ICO.ck}</span></button>`}
+function renderSvc(){
+  const rest=SVC.map(x=>x[0]).filter(id=>!POP.includes(id));
+  if(rest.some(id=>st.svcs.includes(id)))moreOpen=true;
+  $('#svcList').innerHTML=`<div class="gl">${T[L].popular}</div><div class="rows">${POP.map(rowH).join('')}</div>
+  <div class="mo${moreOpen?' open':''}"><button type="button" class="mob"><span>${T[L].others} (${rest.length})</span><span class="pl">+</span></button>
+  <div class="acc-body"><div><div class="acc-in">${GR.map(g=>{const ids=g[4].filter(id=>!POP.includes(id));return ids.length?`<div class="gl">${L==='az'?g[1]:g[2]}</div><div class="rows">${ids.map(rowH).join('')}</div>`:''}).join('')}</div></div></div></div>`;
+  $$('#svcList .row').forEach(b=>b.onclick=()=>{const id=b.dataset.s;st.svcs=st.svcs.includes(id)?st.svcs.filter(x=>x!==id):[...st.svcs,id];
+    b.classList.toggle('on');b.setAttribute('aria-pressed',st.svcs.includes(id));nav()});
+  const mo=$('#svcList .mo');mo.querySelector('.mob').onclick=()=>{moreOpen=mo.classList.toggle('open')};
+}
+function pick(id){st.svcs=[id];renderSvc();go(1);nav()}
+
+/* ============ ШАГ 2: день и время ============ */
+const MON={az:['yanvar','fevral','mart','aprel','may','iyun','iyul','avqust','sentyabr','oktyabr','noyabr','dekabr'],ru:['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря']};
+function dayLabel(i){const d=new Date();d.setDate(d.getDate()+i);return {n:[T[L].today,T[L].tomorrow,T[L].after][i],s:d.getDate()+' '+MON[L][d.getMonth()]}}
+function freeSlots(day){const now=new Date(),cut=now.getHours()*60+now.getMinutes()+20,a=[];
+  for(let h=8;h<22;h++)for(const m of[0,30]){if(h>=13&&h<15)continue;if(day===0&&h*60+m<cut)continue;a.push(String(h).padStart(2,'0')+':'+(m?'30':'00'))}return a}
+function renderDays(){
+  if(st.day===0&&!freeSlots(0).length)st.day=1;
+  $('#days').innerHTML=[0,1,2].map(i=>{const l=dayLabel(i),off=!freeSlots(i).length;return `<button type="button" class="day${st.day===i?' on':''}" data-d="${i}"${off?' disabled':''}>${l.n}<small>${l.s}</small></button>`}).join('');
+  $$('#days .day').forEach(b=>b.onclick=()=>{st.day=+b.dataset.d;st.time=null;renderDays();renderTimes();nav()});
+}
+function renderTimes(){
+  const sl=freeSlots(st.day),parts=[[T[L].morning,t=>t<'13:00'],[T[L].noon,t=>t>='15:00'&&t<'18:00'],[T[L].evening,t=>t>='18:00']];
+  $('#times').innerHTML=parts.map(([n,f])=>{const a=sl.filter(f);if(!a.length)return '';return `<div class="gl">${n}</div><div class="tg">${a.map(t=>`<button type="button" class="tm${st.time===t?' on':''}" data-t2="${t}">${t}</button>`).join('')}</div>`}).join('')||`<p class="none">${T[L].noneT}</p>`;
+  $$('#times .tm').forEach(b=>b.onclick=()=>{st.time=b.dataset.t2;$$('#times .tm').forEach(x=>x.classList.toggle('on',x===b));nav()});
+}
+
+/* ============ ШАГ 3: проверка и контакты ============ */
+function range(){let a=0,b=0;st.svcs.forEach(id=>{const p=S(id)[3].split('–').map(Number);a+=p[0];b+=p[1]||p[0]});return a===b?a+' ₼':a+'–'+b+' ₼'}
+function svcName(){return st.svcs.map(id=>nmS(S(id))).join(', ')}
+function dayText(){const l=dayLabel(st.day);return `${l.n} (${l.s})`}
+function renderSum(){
+  $('#sumc').innerHTML=`<div class="sl"><span>${T[L].lS}</span><b>${svcName()}</b><button type="button" data-go="1">${T[L].chg}</button></div>
+  <div class="sl"><span>${T[L].lT}</span><b>${dayText()}, ${st.time}</b><button type="button" data-go="2">${T[L].chg}</button></div>
+  <div class="sl"><span>${T[L].lP}</span><b>${range()}</b></div>`;
+  $$('#sumc [data-go]').forEach(b=>b.onclick=()=>go(+b.dataset.go,true));
+}
+
+/* ============ ВАЛИДАЦИЯ ============ */
+const nm=$('#nm'),ph=$('#ph');
+nm.addEventListener('input',()=>{let v=nm.value.replace(/[^A-Za-zÇçƏəĞğİıÖöŞşÜüА-Яа-яЁё\s-]/g,'').replace(/\s{2,}/g,' ').replace(/^[\s-]+/,'');
+  v=v.replace(/(^|[\s-])(\S)/g,(a,b,c)=>b+c.toLocaleUpperCase(L==='az'?'tr':'ru'));nm.value=v.slice(0,30);chkName(false);nav()});
+function fmt(d){if(st.cc==='994'){d=d.slice(0,9);return [d.slice(0,2),d.slice(2,5),d.slice(5,7),d.slice(7,9)].filter(Boolean).join(' ')}
+  d=d.slice(0,10);return [d.slice(0,3),d.slice(3,6),d.slice(6,8),d.slice(8,10)].filter(Boolean).join(' ')}
+ph.addEventListener('input',()=>{let d=ph.value.replace(/\D/g,'');if(st.cc==='994'&&d.startsWith('994'))d=d.slice(3);if(st.cc==='994'&&d.startsWith('0'))d=d.slice(1);if(st.cc==='7'&&(d.startsWith('7')||d.startsWith('8'))&&d.length>10)d=d.slice(1);ph.value=fmt(d);chkPh(false);nav()});
+ph.addEventListener('keydown',e=>{if(e.key.length===1&&!/\d/.test(e.key)&&!e.ctrlKey&&!e.metaKey)e.preventDefault()});
+nm.addEventListener('blur',()=>chkName(true));ph.addEventListener('blur',()=>chkPh(true));
+$('#cc').onclick=()=>{st.cc=st.cc==='994'?'7':'994';$('#cc').textContent=st.cc==='994'?'🇦🇿 +994':'🇷🇺 +7';ph.placeholder=st.cc==='994'?'77 742 22 85':'928 123 45 67';ph.value='';chkPh(false);nav();ph.focus()};
+function nameOk(){return nm.value.trim().replace(/[\s-]/g,'').length>=2}
+function phErr(){const d=ph.value.replace(/\D/g,'');
+  if(st.cc==='994'){if(d.length<9)return T[L].ePh;if(!['50','51','55','10','60','70','77','99'].includes(d.slice(0,2)))return T[L].ePhOp;return ''}
+  if(d.length<10||d[0]!=='9')return T[L].ePhRu;return ''}
+function chkName(show){const ok=nameOk(),e=$('#eNm');if(!ok&&show){e.textContent=T[L].eName;e.classList.add('show');nm.classList.add('bad')}else{e.classList.remove('show');nm.classList.remove('bad')}}
+function chkPh(show){const m=phErr(),e=$('#ePh');if(m&&show){e.textContent=m;e.classList.add('show');ph.classList.add('bad')}else{e.classList.remove('show');ph.classList.remove('bad')}}
+
+/* ============ НАВИГАЦИЯ ПО ШАГАМ ============ */
+function go(n,back,quiet){st.step=n;$$('.pane').forEach((p,i)=>{p.classList.toggle('on',i===n-1);p.classList.toggle('back',!!back&&i===n-1)});
+  if(n===3)renderSum();nav();
+  if(quiet)return;const top=$('#bk').getBoundingClientRect().top;if(top<0||top>innerHeight*.5)$('#bk').scrollIntoView({behavior:'smooth',block:'start'});}
+function nav(){
+  const n=st.step,names=[T[L].st1,T[L].st2,T[L].st3];$('#ptS').textContent=names[n-1];$('#ptN').textContent=`${n} / 3`;$('#pbar').style.width=(n/3*100)+'%';
+  $('#bBack').style.display=n===1?'none':'';
+  const b=$('#bNext');let ok,label;
+  if(n===1){ok=st.svcs.length>0;label=ok?`${T[L].next} · ${range()}`:T[L].pick1}
+  else if(n===2){ok=!!st.time;label=ok?`${T[L].next} · ${st.time}`:T[L].pick2}
+  else{ok=nameOk()&&!phErr();label=T[L].send}
+  b.textContent=label;b.classList.toggle('off',!ok);
+  if(n===3&&ok){b.href=`https://wa.me/${WA}?text=${encodeURIComponent(T[L].msg(svcName(),dayText(),st.time,nm.value.trim(),'+'+st.cc+' '+ph.value,range()))}`;b.target='_blank'}
+  else{b.href='#bk';b.removeAttribute('target')}
+}
+$('#bBack').onclick=()=>go(Math.max(1,st.step-1),true);
+$('#bNext').onclick=e=>{const n=st.step;
+  if(n<3){e.preventDefault();if(n===1&&st.svcs.length)go(2);else if(n===2&&st.time)go(3);return}
+  if($('#bNext').classList.contains('off')){e.preventDefault();chkName(true);chkPh(true)}
+};
+function upd(){nav()}
+function setWa(){$$('[data-bot]').forEach(b=>b.onclick=()=>Bot.open(b.dataset.bot||''))}
+
+/* ============ ЯЗЫК, СТАТУС, МЕЛОЧИ ============ */
+function applyLang(){
+  document.documentElement.lang=L;
+  $$('[data-t]').forEach(el=>{const v=T[L][el.dataset.t];if(typeof v==='string')el.innerHTML=v});
+  $$('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===L));
+  nm.placeholder=T[L].namePh;
+  if(typeof Bot!=='undefined')Bot.lang();
+  renderPrices();renderSvc();renderDays();renderTimes();status();chkName(false);chkPh(false);if(st.step===3)renderSum();nav();
+}
+$$('.lang button').forEach(b=>b.onclick=()=>{L=b.dataset.l;try{localStorage.setItem('igid_lang',L)}catch(e){}applyLang()});
+function status(){
+  // время Баку (UTC+4), чтобы статус был верный с любого телефона
+  const n=new Date(Date.now()+(new Date().getTimezoneOffset()+240)*60000);const m=n.getHours()*60+n.getMinutes();
+  let txt,on=true;if(m<480||m>=1320){txt=T[L].closed;on=false}else if(m>=780&&m<900){txt=T[L].lunch+' · 15:00';on=false}else txt=T[L].open;
+  $('#openTxt').textContent=txt;$('#dot').classList.toggle('off',!on);
+}
+addEventListener('scroll',()=>{$('#hdr').classList.toggle('sc',scrollY>8);const b=$('#bk').getBoundingClientRect();$('#fab').classList.toggle('hide',$('#bot').classList.contains('open')||(b.top<innerHeight*.75&&b.bottom>innerHeight*.25))},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+$$('.rv').forEach(el=>io.observe(el));
+
+/* ============ ПОМОЩНИК: отвечает только тем, что знаем точно ============ */
+const B={
+az:{hi:'Salam! Mən İgid bərbərxanasının köməkçisiyəm. Qiymət, iş saatı, ünvan və ya növbə barədə soruş.',ph:'Sualını yaz…',
+ q:['Qiymətlər','Növbəyə yazıl','İş saatları','Ünvan','Boş vaxt var?','Ustaya sual'],
+ greet:'Salam! Nə ilə kömək edim?',thanks:'Dəyməz! Növbəni unutma 🙂',bot:'Bəli, mən saytın köməkçisiyəm, insan deyiləm. Qiymət, vaxt və ünvanı deyirəm, növbəyə yazdırıram. Bilmədiyimi ustaya ötürürəm.',
+ hours:'Hər gün 08:00–22:00. Nahar fasiləsi 13:00–15:00.',addr:'Qusar, Çingiz Qurbanov küçəsi.',map:'Xəritədə aç',
+ book:'Növbə 3 addımdır: xidmət, gün və saat, ad və telefon. Göstərim?',bookBtn:'Növbəyə keç',
+ free:'Dəqiq boş vaxtı usta özü təsdiq edir. Formada istədiyin saatı seç, usta boşalan kimi cavab verəcək. Keçmiş saatlar və nahar artıq bağlıdır.',
+ prices:'Əsas qiymətlər:',allp:'Hamısı',goods:'Satışda: Pivot Point şampun 15 ₼, maska 15 ₼, Redline gel 15 ₼, quru lak 10 ₼.',
+ perf:'Tökmə ətirlər var. Çeşid və qiyməti usta deyir. Sualını ona ötürüm?',
+ range:'Aralıq qiymət saçın uzunluğundan və işin həcmindən asılıdır, dəqiqini usta deyəcək.',
+ unk:'Bunu dəqiq bilmirəm və uydurmaq istəmirəm. Sualını ustaya ötürə bilərəm, o boşalanda cavab verəcək.',
+ esc:'Sualını bir mesajda yaz, ustaya ötürəcəyəm:',escName:'Adın nədir?',escBtn:'Ustaya göndər',escDone:'Hazırdır. Düyməyə bas, sual ustaya gedəcək. O, müştəri ilə məşğuldursa, bir az sonra cavab verəcək.',
+ escMsg:(q,n)=>`Salam! Saytdan sual:\n«${q}»\nAd: ${n}`,ask:'Ustaya sual',
+ kw:{greet:['salam','salamlar','sabahınız','axşamınız'],thanks:['sağ ol','sağol','təşəkkür','çox sağ'],bot:['bot','robot','süni','insansan','canlı'],
+  hours:['saat neç','iş saat','açıq','bağlı','nahar','nə vaxt açıl'],addr:['ünvan','harda','harada','yer','xəritə','necə gəl'],
+  book:['növbə','yazıl','yazdır','qeyd'],free:['boş','bu gün olar','indi olar','sabah olar'],
+  prices:['qiymət','neçəyə','neçə manat','nə qədər','pul','manat','prays'],goods:['şampun','maska','gel','lak'],perf:['ətir','etir','duxi','parfüm'],
+  unk:['kart','nağd','uşaq','neçə dəqiqə','nə qədər çəkir','vaxt aparır','endirim','kampaniya']}},
+ru:{hi:'Салам! Я помощник барбершопа İgid. Спроси про цены, часы работы, адрес или запись.',ph:'Напиши вопрос…',
+ q:['Цены','Записаться','Часы работы','Адрес','Есть свободное время?','Вопрос мастеру'],
+ greet:'Салам! Чем помочь?',thanks:'Не за что! Не забудь записаться 🙂',bot:'Да, я помощник сайта, не человек. Подскажу цены, время и адрес, запишу. Чего не знаю, передам мастеру.',
+ hours:'Каждый день 08:00–22:00. Обед 13:00–15:00.',addr:'Гусар, улица Чингиз Гурбанова.',map:'Открыть карту',
+ book:'Запись в 3 шага: услуга, день и время, имя и телефон. Показать?',bookBtn:'К записи',
+ free:'Точное свободное время подтверждает сам мастер. Выбери в форме удобное время, он ответит, как освободится. Прошедшее время и обед уже закрыты.',
+ prices:'Основные цены:',allp:'Все цены',goods:'В продаже: шампунь Pivot Point 15 ₼, маска 15 ₼, гель Redline 15 ₼, сухой лак 10 ₼.',
+ perf:'Есть духи на разлив. Ассортимент и цену говорит мастер. Передать ему вопрос?',
+ range:'Цена «от–до» зависит от длины волос и объёма работы, точную скажет мастер.',
+ unk:'Этого я точно не знаю и выдумывать не буду. Могу передать вопрос мастеру, он ответит, когда освободится.',
+ esc:'Напиши вопрос одним сообщением, я передам мастеру:',escName:'Как тебя зовут?',escBtn:'Отправить мастеру',escDone:'Готово. Нажми кнопку, вопрос уйдёт мастеру. Если он с клиентом, ответит чуть позже.',
+ escMsg:(q,n)=>`Салам! Вопрос с сайта:\n«${q}»\nИмя: ${n}`,ask:'Вопрос мастеру',
+ kw:{greet:['салам','привет','здравствуй','добрый'],thanks:['спасибо','благодар','сагол'],bot:['бот','робот','ты человек','живой','нейросет'],
+  hours:['часы','во сколько','открыт','закрыт','обед','до скольки','график'],addr:['адрес','где','как добраться','карта','находит'],
+  book:['запис','записат','очередь'],free:['свобод','сегодня можно','сейчас можно','завтра можно'],
+  prices:['цен','сколько','стоит','прайс','манат','стоимост'],goods:['шампун','маск','гель','лак'],perf:['духи','парфюм','аромат'],
+  unk:['карт','налич','ребен','ребён','детск','сколько по времени','долго','скидк','акци']}}
+};
+const Bot=(()=>{
+  const bm=$('#bm'),bi=$('#bi');let mode=null,escQ='',started=false;
+  const low=t=>t.toLocaleLowerCase(L==='az'?'tr':'ru').trim();
+  function add(html,who='b',acts){const d=document.createElement('div');d.className='msg '+who;
+    if(who==='u')d.textContent=html;else d.innerHTML=html;
+    if(acts){const a=document.createElement('div');a.className='mact';acts.forEach(x=>{const e=x.href?document.createElement('a'):document.createElement('button');e.textContent=x.t;
+      if(x.href){e.href=x.href;e.target='_blank';e.rel='noopener'}else{e.type='button';e.onclick=x.on}a.appendChild(e)});d.appendChild(a)}
+    bm.appendChild(d);bm.scrollTop=bm.scrollHeight}
+  function say(html,acts){const t=document.createElement('div');t.className='msg b typing';t.innerHTML='<i></i><i></i><i></i>';bm.appendChild(t);bm.scrollTop=bm.scrollHeight;
+    setTimeout(()=>{t.remove();add(html,'b',acts)},450+Math.min(html.length*6,700))}
+  const goBook=()=>{close();$('#book').scrollIntoView({behavior:'smooth'})};
+  const escBtn=()=>({t:B[L].ask,on:()=>startEsc()});
+  function startEsc(q){mode='q';say(B[L].esc)}
+  function svcMatch(t){return SVC.filter(x=>{const a=low(x[1]),r=low(x[2]);return [a,r].some(n=>n.split(/[\s()]+/).some(w=>w.length>3&&t.includes(w.slice(0,Math.max(4,w.length-2)))))})}
+  function priceList(arr){return arr.map(x=>`<div class="pl2"><span>${L==='az'?x[1]:x[2]}</span><b>${x[3]} ₼</b></div>`).join('')}
+  function answer(raw){
+    const t=low(raw),k=B[L].kw,has=key=>k[key].some(w=>t.includes(w));
+    if(mode==='q'){escQ=raw;mode='n';say(B[L].escName);return}
+    if(mode==='n'){const n=raw.replace(/[^A-Za-zÇçƏəĞğİıÖöŞşÜüА-Яа-яЁё\s-]/g,'').trim().slice(0,30).replace(/(^|[\s-])(\S)/g,(a,b,c)=>b+c.toLocaleUpperCase(L==='az'?'tr':'ru'))||'—';mode=null;
+      say(B[L].escDone,[{t:B[L].escBtn,href:`https://wa.me/${WA}?text=${encodeURIComponent(B[L].escMsg(escQ,n))}`}]);return}
+    const svc=svcMatch(t);
+    if(has('bot'))return say(B[L].bot);
+    if(svc.length&&(has('prices')||svc.length<4)){return say(priceList(svc)+(svc.some(x=>x[3].includes('–'))?`<div style="margin-top:6px;font-size:13px;color:var(--mut)">${B[L].range}</div>`:''),[{t:B[L].bookBtn,on:()=>{pick(svc[0][0]);goBook()}}])}
+    if(has('perf'))return say(B[L].perf,[escBtn()]);
+    if(has('goods'))return say(B[L].goods);
+    if(has('unk'))return say(B[L].unk,[escBtn()]);
+    if(has('free'))return say(B[L].free,[{t:B[L].bookBtn,on:goBook}]);
+    if(has('prices'))return say(B[L].prices+priceList(SVC.filter(x=>x[4])),[{t:B[L].allp,on:()=>say(priceList(SVC.filter(x=>!x[4])))},{t:B[L].bookBtn,on:goBook}]);
+    if(has('hours'))return say(B[L].hours,[{t:B[L].bookBtn,on:goBook}]);
+    if(has('addr'))return say(B[L].addr,[{t:B[L].map,href:'https://www.google.com/maps/search/?api=1&query=%C4%B0gid+Barbershop+Qusar+%C3%87ingiz+Qurbanov'}]);
+    if(has('book'))return say(B[L].book,[{t:B[L].bookBtn,on:goBook}]);
+    if(has('thanks'))return say(B[L].thanks);
+    if(has('greet'))return say(B[L].greet);  // на приветствие только приветствие
+    return say(B[L].unk,[escBtn(),{t:B[L].bookBtn,on:goBook}]);
+  }
+  function quick(){const q=B[L].q,acts=[()=>answer(B[L].kw.prices[0]),goBook,()=>answer(B[L].kw.hours[1]),()=>answer(B[L].kw.addr[0]),()=>answer(B[L].kw.free[0]),()=>startEsc()];
+    $('#bq').innerHTML='';q.forEach((x,i)=>{const b=document.createElement('button');b.type='button';b.textContent=x;b.onclick=()=>{add(x,'u');acts[i]()};$('#bq').appendChild(b)})}
+  $('#bf').onsubmit=e=>{e.preventDefault();const v=bi.value.trim();if(!v)return;add(v,'u');bi.value='';answer(v)};
+  function open(topic){$('#bot').classList.add('open');$('#fab').classList.add('hide');bi.placeholder=B[L].ph;quick();
+    if(!started){started=true;add(B[L].hi)}
+    if(topic==='perf'){add(L==='az'?'Ətirlər':'Духи','u');answer(B[L].kw.perf[0])}
+    setTimeout(()=>{if(matchMedia('(min-width:601px)').matches)bi.focus()},300)}
+  function close(){$('#bot').classList.remove('open');$('#fab').classList.remove('hide')}
+  $('#bx').onclick=close;addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+  return {open,close,lang:()=>{bi.placeholder=B[L].ph;quick()}};
+})();
+applyLang();go(1,false,true);setInterval(status,60000);
+</script>
+</body>
+</html>
