@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="az">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
@@ -16,27 +16,37 @@ a.c{display:flex;flex-direction:column;gap:6px;padding:20px;border-radius:16px;b
 a.c:hover{transform:translateY(-4px);border-color:var(--a)}
 .c b{font-size:18px}.c span{color:var(--mut);font-size:14px}
 .c i{font-style:normal;font-size:12px;color:var(--a);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.tp{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.lgs{display:flex;gap:6px;flex:none}.lgs button{height:38px;min-width:44px;border-radius:10px;border:1px solid #2a2a2e;background:none;color:var(--mut);font:700 13px system-ui;cursor:pointer}.lgs button.on{background:var(--ink);color:#000}
 h2{font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);margin:34px 0 12px}
 footer{margin-top:40px;color:var(--mut);font-size:13px}footer a{color:var(--ink)}
 </style>
 </head>
 <body><div class="w">
-<h1>İgid Barbershop: все варианты</h1>
-<p class="s">Демо-сайты студии Tamam. Цены настоящие, запись пока работает как демо.</p>
-<h2>Рабочие версии</h2>
+<div class="tp"><h1 data-t="h"></h1><div class="lgs"><button class="on" data-lang="az">AZ</button><button data-lang="ru">RU</button></div></div>
+<p class="s" data-t="s"></p>
+<h2 data-t="g1"></h2>
 <div class="g">
-<a class="c" href="/"><i>Основной</i><b>Запись + помощник</b><span>Без кнопок WhatsApp, запись в 3 шага</span></a>
-<a class="c" href="/prostoy/"><i>Простой</i><b>Простой сайт</b><span>С кнопками WhatsApp и звонка</span></a>
-<a class="c" href="/graphite/"><i>Тёмный</i><b>Графит</b><span>Основной сайт в тёмных тонах</span></a>
-<a class="c" href="/steel/"><i>Тёмный</i><b>Сталь</b><span>Основной сайт, холодный тёмный</span></a>
-<a class="c" href="/v2/"><i>v2</i><b>Сайт + панель владельца</b><span>Запись, подбор образа, CRM для мастера</span></a>
+<a class="c" href="/"><i data-t="a1"></i><b data-t="b1"></b><span data-t="c1"></span></a>
+<a class="c" href="/prostoy/"><i data-t="a2"></i><b data-t="b2"></b><span data-t="c2"></span></a>
+<a class="c" href="/graphite/"><i data-t="a3"></i><b data-t="b3"></b><span data-t="c3"></span></a>
+<a class="c" href="/steel/"><i data-t="a3"></i><b data-t="b4"></b><span data-t="c4"></span></a>
+<a class="c" href="/v2/"><i>v2</i><b data-t="b5"></b><span data-t="c5"></span></a>
 </div>
-<h2>Новый дизайн (06.12)</h2>
+<h2 data-t="g2"></h2>
 <div class="g">
-<a class="c" href="/v3/"><i>v3</i><b>Чёрно-белый</b><span>Классика: чёрно-белый и чёрно-серый</span></a>
-<a class="c" href="/v4/"><i>v4</i><b>Кино</b><span>Фото зала стоит на месте, анимации, параллакс</span></a>
-<a class="c" href="/v5/"><i>v5</i><b>Журнальный</b><span>Прайс-меню, 3 палитры</span></a>
-<a class="c" href="/v6/"><i>v6</i><b>Простой, как BarbarossA</b><span>Таблица цен, 6 палитр</span></a>
+<a class="c" href="/v3/"><i>v3</i><b data-t="b6"></b><span data-t="c6"></span></a>
+<a class="c" href="/v4/"><i>v4</i><b data-t="b7"></b><span data-t="c7"></span></a>
+<a class="c" href="/v5/"><i>v5</i><b data-t="b8"></b><span data-t="c8"></span></a>
+<a class="c" href="/v6/"><i>v6</i><b data-t="b9"></b><span data-t="c9"></span></a>
 </div>
-<footer>Сделано студией <a href="https://tamam-site.tamam.workers.dev/" target="_blank" rel="noopener">Tamam</a></footer>
-</div></body></html>
+<footer><span data-t="f"></span> <a href="https://tamam-site.tamam.workers.dev/" target="_blank" rel="noopener">Tamam</a></footer>
+</div><script>
+{const T={az:{h:"İgid Barbershop: bütün variantlar",s:"Tamam studiyasının demo saytları. Qiymətlər həqiqidir, növbə hələlik demo kimi işləyir.",g1:"İşlək versiyalar",g2:"Yeni dizayn (06.12)",
+a1:"Əsas",b1:"Növbə + köməkçi",c1:"WhatsApp düyməsiz, 3 addımda növbə",a2:"Sadə",b2:"Sadə sayt",c2:"WhatsApp və zəng düymələri ilə",a3:"Tünd",b3:"Qrafit",c3:"Əsas sayt tünd rənglərdə",b4:"Polad",c4:"Əsas sayt, soyuq tünd",
+b5:"Sayt + sahibin paneli",c5:"Növbə, obraz seçimi, usta üçün CRM",b6:"Ağ-qara",c6:"Klassika: ağ-qara və qara-boz",b7:"Kino",c7:"Zalın şəkli yerində durur, animasiya, parallaks",b8:"Jurnal",c8:"Qiymət menyusu, 3 palitra",b9:"Sadə, BarbarossA kimi",c9:"Qiymət cədvəli, 6 palitra",f:"Hazırladı:"},
+ru:{h:"İgid Barbershop: все варианты",s:"Демо-сайты студии Tamam. Цены настоящие, запись пока работает как демо.",g1:"Рабочие версии",g2:"Новый дизайн (06.12)",
+a1:"Основной",b1:"Запись + помощник",c1:"Без кнопок WhatsApp, запись в 3 шага",a2:"Простой",b2:"Простой сайт",c2:"С кнопками WhatsApp и звонка",a3:"Тёмный",b3:"Графит",c3:"Основной сайт в тёмных тонах",b4:"Сталь",c4:"Основной сайт, холодный тёмный",
+b5:"Сайт + панель владельца",c5:"Запись, подбор образа, CRM для мастера",b6:"Чёрно-белый",c6:"Классика: чёрно-белый и чёрно-серый",b7:"Кино",c7:"Фото зала стоит на месте, анимации, параллакс",b8:"Журнальный",c8:"Прайс-меню, 3 палитры",b9:"Простой, как BarbarossA",c9:"Таблица цен, 6 палитр",f:"Сделано студией"}};
+const set=l=>{document.documentElement.lang=l;document.querySelectorAll("[data-t]").forEach(e=>e.textContent=T[l][e.dataset.t]);document.querySelectorAll("[data-lang]").forEach(b=>b.classList.toggle("on",b.dataset.lang===l))};
+document.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>set(b.dataset.lang));set("az")}
+</script></body></html>
